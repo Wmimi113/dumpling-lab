@@ -1,0 +1,1 @@
+const menu=document.querySelector('#musicMenu'),notice=document.querySelector('#musicNotice');menu?.addEventListener('click',()=>{notice.hidden=!notice.hidden});document.querySelector('#closeMusic')?.addEventListener('click',()=>{notice.hidden=true});
